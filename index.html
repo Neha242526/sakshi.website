@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dear Sakshi 💎</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: pink;
+      text-align: center;
+    }
+
+    h1 {
+      color: #ff4d88;
+      margin-top: 20px;
+    }
+
+    .heart {
+      font-size: 40px;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      0% {transform: scale(1);}
+      50% {transform: scale(1.2);}
+      100% {transform: scale(1);}
+    }
+
+    img {
+      width: 250px;
+      border-radius: 15px;
+      margin: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #ff4d88;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Dear Sakshi 💎</h1>
+
+<p>I miss you so much 🥺💖</p>
+
+<div class="heart">❤️</div>
+
+<p>agar meri yaad nhi aa rahi to ye dekh le kya pata thodi ajaye 💕</p>
+
+<img src="image1.jpg">
+<img src="image2.jpg">
+
+<br><br>
+
+<button onclick="playMusic()">Play Song 🎶</button>
+
+<p>— Neha 🐷💫</p>
+
+<audio id="song">
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playMusic() {
+  document.getElementById("song").play();
+}
+</script>
+
+</body>
+</html>
